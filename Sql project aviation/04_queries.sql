@@ -1,0 +1,11 @@
+-- =====================================================================
+-- Civil Air Trajectory & Flow Analyzer - Analytical Queries
+-- File: sql/04_queries.sql
+-- Prerequisite: Run 01_schema.sql, 02_triggers.sql, and 03_seed_data.sql
+-- =====================================================================
+
+-- TODO: Add analytical SQL queries (CTEs, Window Functions, spatial KPIs)
+-- Examples of operational metrics to implement:
+-- - Delay breakdown by airline / airport / cause category
+-- - Runway utilization and taxiway queue / bottleneck intervals (LAG/LEAD)
+-- - Holding pattern detection and approach time reconstruction

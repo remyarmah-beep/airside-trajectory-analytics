@@ -1,0 +1,15 @@
+-- =====================================================================
+-- Civil Air Trajectory & Flow Analyzer - Reference & Seed Data
+-- File: sql/03_seed_data.sql
+-- Prerequisite: Run 01_schema.sql and 02_triggers.sql first
+-- =====================================================================
+
+-- TODO: Insert parent tables first to satisfy foreign key constraints:
+-- 1. Compagnie
+-- 2. Aeroport
+-- 3. Retard (Reminder: include code_cause = 'A_DEFINIR' for trigger fn_delay_subit)
+-- 4. Piste
+-- 5. Avion
+-- 6. Vol
+-- 7. Trajectoire_atm (PostGIS geom and takeoff/landing timestamps auto-populate via t_live_tracking)
+-- 8. subit
